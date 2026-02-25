@@ -1,0 +1,168 @@
+{
+  "kind": "build_request",
+  "title": "Redesign site with new visual theme matching uploaded reference",
+  "projectName": "ShriMadhav Astrology",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-15",
+      "text": "Replace the current Cosmic Light theme with a new warm astrology theme inspired by the uploaded reference image. Use a clean white/off-white base (#FFFFFF / #FFFDF7), warm amber/golden yellow accents (#F5A623 / #E8A020) for highlights and section labels, saffron-orange (#FF6B00) for primary CTA buttons, and deep charcoal (#1A1A1A) for body text. Section label tags (e.g. 'OUR SERVICES', 'FEATURED COURSES') should appear as small uppercase gold-colored text above section headings. Card backgrounds should be soft warm white with subtle gold borders or shadows. The hero section should use a light warm background (not dark) with large bold Poppins headings and a prominent CTA. Statistics row (Years Experience, Consultations, Courses) should display inline with gold numbers. Apply this theme consistently across all pages: HomePage, CoursesPage, BookConsultationPage, WorkshopsPage, BlogListingPage, BlogDetailPage, DashboardPage, and all admin pages.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "change the design and theme"
+        ]
+      },
+      "acceptanceCriteria": [
+        "White/off-white base background is used site-wide with no dark backgrounds on public pages",
+        "Section label tags appear as small uppercase amber/gold text above headings on all major sections",
+        "Primary CTA buttons use saffron-orange (#FF6B00) fill",
+        "Card components have warm white backgrounds with subtle gold border or shadow",
+        "Hero section uses a light warm background with large Poppins bold heading",
+        "Statistics row on the hero displays gold-colored numbers inline",
+        "Tailwind config and index.css are updated to reflect the new color tokens",
+        "Theme is consistently applied across all public and admin pages"
+      ]
+    },
+    {
+      "id": "REQ-16",
+      "text": "Update the Header component to match the reference design: logo on the left with site name in bold dark text, navigation links (Home, Consultations, Courses, Live Classes, Community) in dark charcoal with hover underline in gold, Login button as an outlined button, and a filled saffron 'Book Now' CTA button on the right. Remove any heavy background colors from the header; use a clean white sticky header with a subtle bottom border.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "change the design and theme"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Header background is white with a subtle bottom border",
+        "Nav links are dark charcoal with gold hover state",
+        "Login button is outlined (no fill)",
+        "Book Now button is saffron-filled",
+        "Header is sticky and fully mobile-responsive with hamburger menu"
+      ]
+    },
+    {
+      "id": "REQ-17",
+      "text": "Redesign the HomePage hero section to match the reference: light warm background, a small gold pill label above the headline (e.g. 'EXPERT VEDIC ASTROLOGY'), large two-line Poppins Bold headline ('Discover Your Cosmic Destiny with Vedic Astrology'), a short subheadline paragraph, a saffron 'Book Consultation' filled button and a ghost/outlined 'Explore Courses' button side by side, and a statistics row below showing Years Experience, Consultations count, and Courses count with large gold numbers and small labels.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "change the design and theme"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hero has a warm light background (no dark overlay)",
+        "Gold pill label appears above the main headline",
+        "Headline is Poppins Bold, large, two lines",
+        "Two CTA buttons (saffron filled + ghost outlined) are side by side",
+        "Statistics row shows 3 metrics with large gold numbers"
+      ]
+    },
+    {
+      "id": "REQ-18",
+      "text": "Redesign the Consultation and Courses sections on the HomePage to use horizontal card layouts matching the reference: consultation service cards with a thin gold left border accent, course cards with a thumbnail image placeholder on the left, title, short description, MRP crossed out, discounted price in gold, and a saffron 'Book Now' / 'Enroll' button. Add small uppercase gold section-label tags ('OUR SERVICES', 'FEATURED COURSES') above each section heading.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "change the design and theme"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Consultation cards have a gold left-border accent and white card background",
+        "Course cards show a thumbnail placeholder, crossed-out MRP, gold discounted price, and CTA button",
+        "Section label tags are small uppercase gold text above section headings",
+        "All cards are responsive and stack on mobile"
+      ]
+    },
+    {
+      "id": "REQ-19",
+      "text": "Redesign the Live Classes / Workshops section on the HomePage to use a dark charcoal background band (the only dark section, used as a visual divider) with white text, a gold video/play icon, headline 'Join Live Classes', a short subheadline, a saffron CTA button, and a two-column grid of upcoming event cards below it with event title, date, and price in white/gold on dark.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "change the design and theme"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Live Classes band uses a dark charcoal (#1A1A1A or #2D2D2D) background",
+        "Headline, subheadline, and event details are white/light text on dark background",
+        "Gold play/video icon is displayed above the headline",
+        "Saffron CTA button is present",
+        "Event cards display title, date, and price clearly"
+      ]
+    },
+    {
+      "id": "REQ-20",
+      "text": "Update the Footer to match the reference design: dark charcoal background (#1A1A1A), white logo and site name on the left with a short tagline, Quick Links column in the center, Contact Us column on the right with phone and email in white, social media icon row, and a bottom copyright bar. Footer layout should be a 3-column grid on desktop and stacked on mobile.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "change the design and theme"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Footer background is dark charcoal",
+        "Three-column layout: brand info, quick links, contact",
+        "Phone and email are displayed in white text",
+        "Social icon row is present",
+        "Bottom copyright bar is included",
+        "Stacks to single column on mobile"
+      ]
+    },
+    {
+      "id": "REQ-21",
+      "text": "Generate a new hero background image for the site matching the reference aesthetic: a warm, softly lit photograph of two hands clasped together (representing trust/guidance) with a warm golden-amber light overlay, suitable as a right-side panel or full-bleed section background. Also generate a new site logo image: the text 'ShriMadhav Astrology' in a clean gold serif or semi-serif font on a transparent background. Use these generated images in the HomePage hero and Header respectively.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "change the design and theme"
+        ]
+      },
+      "acceptanceCriteria": [
+        "New hero background image is rendered in the HomePage hero section",
+        "New logo image is rendered in the Header",
+        "Images are served from frontend/public/assets/generated"
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify files under frontend/src/hooks/ (useInternetIdentity.ts, useActor.ts) or frontend/src/main.tsx",
+    "Do not modify frontend/src/components/ui/ components",
+    "Backend data models and API must remain unchanged",
+    "All existing page routes and functionality must continue to work after the redesign"
+  ],
+  "nonGoals": [
+    "Adding new backend features or changing the data schema",
+    "Changing payment provider (Razorpay) or video provider (Vimeo)",
+    "Changing authentication provider (Internet Identity)",
+    "Modifying admin portal functionality beyond visual restyling"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Warm softly lit close-up photograph of two hands gently clasped together with a golden amber light wash and bokeh background, wide landscape format (hero-hands-bg.dim_1400x800.png)",
+      "Text logo reading 'ShriMadhav Astrology' in an elegant gold serif font on a transparent background (logo-shrimadhav.dim_320x80.png)"
+    ],
+    "edits": []
+  }
+}

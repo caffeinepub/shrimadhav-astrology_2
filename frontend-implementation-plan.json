@@ -1,0 +1,229 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Redesign site with new warm astrology theme matching uploaded reference",
+  "requirements": [
+    {
+      "id": "REQ-15",
+      "summary": "Replace the current Cosmic Light theme with a new warm astrology theme across all pages",
+      "acceptanceCriteria": [
+        "White/off-white base background is used site-wide with no dark backgrounds on public pages",
+        "Section label tags appear as small uppercase amber/gold text above headings on all major sections",
+        "Primary CTA buttons use saffron-orange (#FF6B00) fill",
+        "Card components have warm white backgrounds with subtle gold border or shadow",
+        "Hero section uses a light warm background with large Poppins bold heading",
+        "Statistics row on the hero displays gold-colored numbers inline",
+        "Tailwind config and index.css are updated to reflect the new color tokens",
+        "Theme is consistently applied across all public and admin pages"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Replace the Cosmic Light color palette with the new warm astrology theme. Define colors: white/off-white base (#FFFFFF, #FFFDF7), warm amber/golden yellow (#F5A623, #E8A020), saffron-orange primary (#FF6B00), and deep charcoal text (#1A1A1A). Update theme.extend.colors to use these tokens consistently for primary, secondary, accent, and text color classes."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Update CSS custom properties and global styles to match the new warm theme. Replace dark/cosmic color variables with warm equivalents. Set base background to off-white (#FFFDF7), text to charcoal (#1A1A1A), and primary accent to saffron-orange (#FF6B00). Ensure Tailwind layers are loaded and utility classes align with the new palette."
+        },
+        {
+          "path": "frontend/src/pages/HomePage.tsx",
+          "operation": "modify",
+          "description": "Update all sections to use the new warm color scheme. Apply white/off-white backgrounds, gold section label tags (small uppercase text above headings), and saffron CTA buttons. Ensure the hero section has a light warm background, the statistics row uses gold numbers, and all card components have warm white backgrounds with subtle gold borders or shadows."
+        },
+        {
+          "path": "frontend/src/pages/CoursesPage.tsx",
+          "operation": "modify",
+          "description": "Apply the new warm theme to the courses listing page. Use off-white background, gold section label tags, and warm white card backgrounds with subtle gold accents. Ensure CTA buttons are saffron-filled and text is deep charcoal."
+        },
+        {
+          "path": "frontend/src/pages/BookConsultationPage.tsx",
+          "operation": "modify",
+          "description": "Restyle the consultation booking page with the warm theme. Use off-white page background, warm white form/card backgrounds with gold borders, saffron CTA buttons, and charcoal text. Ensure calendar and step indicators match the new palette."
+        },
+        {
+          "path": "frontend/src/pages/WorkshopsPage.tsx",
+          "operation": "modify",
+          "description": "Apply warm theme colors to the workshops page. Use off-white background, warm white workshop cards with gold accents, saffron CTA buttons, and charcoal text. Ensure countdown timers and pricing display use gold highlights."
+        },
+        {
+          "path": "frontend/src/pages/BlogListingPage.tsx",
+          "operation": "modify",
+          "description": "Restyle the blog listing page with the warm theme. Use off-white background, warm white blog card backgrounds with subtle gold borders, saffron read-more links or buttons, and charcoal text."
+        },
+        {
+          "path": "frontend/src/pages/BlogDetailPage.tsx",
+          "operation": "modify",
+          "description": "Apply the warm theme to the blog detail page. Use off-white background, warm white content area, gold accents for metadata, saffron CTA buttons or links, and charcoal text for the article body."
+        },
+        {
+          "path": "frontend/src/pages/DashboardPage.tsx",
+          "operation": "modify",
+          "description": "Update the user dashboard page to match the warm theme. Use off-white background, warm white card backgrounds with gold borders, saffron CTA buttons, and charcoal text. Ensure tabs and course/workshop listings align with the new palette."
+        },
+        {
+          "path": "frontend/src/pages/admin/AdminDashboardPage.tsx",
+          "operation": "modify",
+          "description": "Apply the warm theme to the admin dashboard overview. Use off-white background, warm white stat cards with gold accents, saffron action buttons, and charcoal text. Ensure summary stats and recent bookings table match the new palette."
+        },
+        {
+          "path": "frontend/src/pages/admin/AdminCoursesPage.tsx",
+          "operation": "modify",
+          "description": "Restyle the admin courses management page with the warm theme. Use off-white background, warm white forms and course cards with gold borders, saffron CTA buttons, and charcoal text. Ensure module/lesson lists and edit forms align with the new palette."
+        },
+        {
+          "path": "frontend/src/pages/admin/AdminConsultationPage.tsx",
+          "operation": "modify",
+          "description": "Apply the warm theme to the admin consultation management page. Use off-white background, warm white slot forms and booking lists with gold accents, saffron action buttons, and charcoal text."
+        },
+        {
+          "path": "frontend/src/pages/admin/AdminWorkshopsPage.tsx",
+          "operation": "modify",
+          "description": "Update the admin workshops page to match the warm theme. Use off-white background, warm white workshop forms and cards with gold borders, saffron CTA buttons, and charcoal text."
+        },
+        {
+          "path": "frontend/src/pages/admin/AdminBlogPage.tsx",
+          "operation": "modify",
+          "description": "Restyle the admin blog management page with the warm theme. Use off-white background, warm white blog forms and post listings with gold accents, saffron action buttons, and charcoal text."
+        },
+        {
+          "path": "frontend/src/pages/admin/AdminStudentsPage.tsx",
+          "operation": "modify",
+          "description": "Apply the warm theme to the admin students page. Use off-white background, warm white student list table with gold highlights, saffron export or action buttons, and charcoal text."
+        },
+        {
+          "path": "frontend/src/components/admin/AdminLayout.tsx",
+          "operation": "modify",
+          "description": "Update the admin layout sidebar and header to match the warm theme. Use off-white main background, dark charcoal sidebar (as a visual divider, matching the footer), gold active link highlights, and saffron accent elements where appropriate."
+        },
+        {
+          "path": "frontend/src/pages/CourseDetailPage.tsx",
+          "operation": "modify",
+          "description": "Restyle the course detail page with the warm theme. Use off-white background, warm white curriculum cards with gold borders, saffron enroll button, and charcoal text. Ensure module/lesson lists have gold accents."
+        },
+        {
+          "path": "frontend/src/pages/LessonViewerPage.tsx",
+          "operation": "modify",
+          "description": "Apply the warm theme to the lesson viewer page. Use off-white background, warm white lesson content area with gold accents, saffron navigation buttons, and charcoal text."
+        },
+        {
+          "path": "frontend/src/pages/BookingConfirmationPage.tsx",
+          "operation": "modify",
+          "description": "Update the booking confirmation page to match the warm theme. Use off-white background, warm white confirmation card with gold checkmark or icon, saffron CTA buttons, and charcoal text."
+        }
+      ]
+    },
+    {
+      "id": "REQ-16",
+      "summary": "Update the Header component to match the reference design with clean white sticky header",
+      "acceptanceCriteria": [
+        "Header background is white with a subtle bottom border",
+        "Nav links are dark charcoal with gold hover state",
+        "Login button is outlined (no fill)",
+        "Book Now button is saffron-filled",
+        "Header is sticky and fully mobile-responsive with hamburger menu"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Header.tsx",
+          "operation": "modify",
+          "description": "Redesign the Header to match the reference: white background with subtle bottom border, logo on the left with site name in bold dark text. Navigation links (Home, Consultations, Courses, Live Classes, Community) in charcoal with gold hover underline. Login button as outlined (border-only), Book Now button as saffron-filled. Ensure sticky positioning. Update mobile menu (hamburger) to match the new theme. Use the generated logo image from frontend/public/assets/generated/logo-shrimadhav.dim_320x80.png for the logo."
+        }
+      ]
+    },
+    {
+      "id": "REQ-17",
+      "summary": "Redesign the HomePage hero section to match the reference with warm light background and statistics row",
+      "acceptanceCriteria": [
+        "Hero has a warm light background (no dark overlay)",
+        "Gold pill label appears above the main headline",
+        "Headline is Poppins Bold, large, two lines",
+        "Two CTA buttons (saffron filled + ghost outlined) are side by side",
+        "Statistics row shows 3 metrics with large gold numbers"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/HomePage.tsx",
+          "operation": "modify",
+          "description": "Redesign the hero section in HomePage.tsx to match the reference: light warm background (use off-white #FFFDF7 or the generated hero background image frontend/public/assets/generated/hero-hands-bg.dim_1400x800.png as a background layer with warm overlay), a small gold pill label above the headline (e.g. 'EXPERT VEDIC ASTROLOGY' in uppercase gold text), large two-line Poppins Bold headline ('Discover Your Cosmic Destiny with Vedic Astrology'), a short subheadline paragraph in charcoal, and two CTA buttons side by side: a saffron-filled 'Book Consultation' button and a ghost/outlined 'Explore Courses' button. Below the CTAs, add a statistics row showing Years Experience, Consultations count, and Courses count with large gold numbers and small labels beneath each."
+        }
+      ]
+    },
+    {
+      "id": "REQ-18",
+      "summary": "Redesign the Consultation and Courses sections on HomePage to use horizontal card layouts with gold accents",
+      "acceptanceCriteria": [
+        "Consultation cards have a gold left-border accent and white card background",
+        "Course cards show a thumbnail placeholder, crossed-out MRP, gold discounted price, and CTA button",
+        "Section label tags are small uppercase gold text above section headings",
+        "All cards are responsive and stack on mobile"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/HomePage.tsx",
+          "operation": "modify",
+          "description": "Redesign the Consultation and Courses sections on HomePage to use horizontal card layouts matching the reference. For Consultation services, display cards with a thin gold left-border accent, warm white background, service title, short description, price, and a saffron 'Book Now' button. For Featured Courses, display cards with a thumbnail image placeholder on the left, course title, short description, MRP crossed out, discounted price in gold, and a saffron 'Enroll' button. Add small uppercase gold section-label tags ('OUR SERVICES', 'FEATURED COURSES') above each section heading. Ensure cards are responsive and stack vertically on mobile."
+        }
+      ]
+    },
+    {
+      "id": "REQ-19",
+      "summary": "Redesign the Live Classes / Workshops section on HomePage with dark charcoal background band",
+      "acceptanceCriteria": [
+        "Live Classes band uses a dark charcoal (#1A1A1A or #2D2D2D) background",
+        "Headline, subheadline, and event details are white/light text on dark background",
+        "Gold play/video icon is displayed above the headline",
+        "Saffron CTA button is present",
+        "Event cards display title, date, and price clearly"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/HomePage.tsx",
+          "operation": "modify",
+          "description": "Redesign the Live Classes / Workshops section on HomePage to use a dark charcoal background band (#1A1A1A or #2D2D2D, the only dark section, used as a visual divider). Display a gold video/play icon above the headline, headline 'Join Live Classes' in white/light text, a short subheadline in white, and a saffron CTA button. Below the header, include a two-column grid of upcoming workshop/event cards with event title, date, and price in white/gold text on dark background. Ensure the section stands out as a dark band between the light sections."
+        }
+      ]
+    },
+    {
+      "id": "REQ-20",
+      "summary": "Update the Footer to match the reference design with dark charcoal background and three-column layout",
+      "acceptanceCriteria": [
+        "Footer background is dark charcoal",
+        "Three-column layout: brand info, quick links, contact",
+        "Phone and email are displayed in white text",
+        "Social icon row is present",
+        "Bottom copyright bar is included",
+        "Stacks to single column on mobile"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Footer.tsx",
+          "operation": "modify",
+          "description": "Update the Footer to match the reference design: dark charcoal background (#1A1A1A), three-column layout on desktop (brand info on the left with white logo, site name, and short tagline; Quick Links column in the center; Contact Us column on the right with phone and email in white). Include a social media icon row and a bottom copyright bar. Footer should stack to a single column on mobile. Use the generated logo image frontend/public/assets/generated/logo-shrimadhav.dim_320x80.png for the footer logo."
+        }
+      ]
+    },
+    {
+      "id": "REQ-21",
+      "summary": "Integrate generated hero background and logo images into the HomePage and Header",
+      "acceptanceCriteria": [
+        "New hero background image is rendered in the HomePage hero section",
+        "New logo image is rendered in the Header",
+        "Images are served from frontend/public/assets/generated"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/HomePage.tsx",
+          "operation": "modify",
+          "description": "Wire the generated hero background image frontend/public/assets/generated/hero-hands-bg.dim_1400x800.png into the HomePage hero section as a background image (use as a CSS background or an img element with absolute positioning and overlay). Apply a warm golden-amber tint overlay if needed to match the reference aesthetic. Ensure the hero text remains legible over the image."
+        },
+        {
+          "path": "frontend/src/components/Header.tsx",
+          "operation": "modify",
+          "description": "Wire the generated logo image frontend/public/assets/generated/logo-shrimadhav.dim_320x80.png into the Header component, displaying it on the left side with the site name. Ensure the logo is visible on both desktop and mobile views and scales appropriately."
+        }
+      ]
+    }
+  ]
+}

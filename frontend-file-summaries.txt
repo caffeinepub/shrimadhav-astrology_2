@@ -1,0 +1,9 @@
+{
+  "frontend/src/utils/csvExport.ts": "Utility function to export an array of objects to a CSV file and trigger a browser download.",
+  "frontend/src/pages/admin/AdminStudentsPage.tsx": "Admin page for viewing all registered students with search, enrollment details, and CSV export functionality.",
+  "frontend/src/pages/admin/AdminWorkshopsPage.tsx": "Admin page for creating workshops, managing registrations, and uploading Vimeo replay video IDs.",
+  "frontend/src/pages/admin/AdminBlogPage.tsx": "Admin page for creating, editing, publishing/unpublishing, and deleting blog posts with SEO meta fields.",
+  "frontend/src/components/admin/AdminLayout.tsx": "Admin layout wrapper with a fixed sidebar navigation using navigate() buttons instead of typed Link components, mobile hamburger menu, and admin-only access guard using role-based auth.",
+  "frontend/src/pages/BookConsultationPage.tsx": "Redesigned consultation booking page with a calendar-first two-step UI — a full monthly calendar with prev/next navigation, today (gold ring) and selected date (saffron) highlighting, dot indicators for dates with available slots, and a 3-column time-pill grid below for the selected date. Booked/blocked slots are greyed out; selecting a time pill scrolls to the booking form. No authentication required — uses `useBookSlotGuest` for all bookings.",
+  "frontend/src/hooks/useQueries.ts": "All React Query hooks for backend interactions, now including the new `useBookSlotGuest` mutation that calls `actor.bookSlotGuest(slotId, name, email, phone, birthDetails)` without requiring authentication, with cache invalidation for `availableSlots`."
+}

@@ -1,0 +1,108 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-25T22:34:27.377Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 7,
+    "implemented": 0,
+    "items": [
+      {
+        "id": "REQ-15",
+        "summary": "Replace the current Cosmic Light theme with a new warm astrology theme inspired by the uploaded reference image. Use a clean white/off-white base (#FFFFFF / #FFFDF7), warm amber/golden yellow accents (#F5A623 / #E8A020) for highlights and section labels, saffron-orange (#FF6B00) for primary CTA buttons, and deep charcoal (#1A1A1A) for body text. Section label tags (e.g. 'OUR SERVICES', 'FEATURED COURSES') should appear as small uppercase gold-colored text above section headings. Card backgrounds should be soft warm white with subtle gold borders or shadows. The hero section should use a light warm background (not dark) with large bold Poppins headings and a prominent CTA. Statistics row (Years Experience, Consultations, Courses) should display inline with gold numbers. Apply this theme consistently across all pages: HomePage, CoursesPage, BookConsultationPage, WorkshopsPage, BlogListingPage, BlogDetailPage, DashboardPage, and all admin pages.",
+        "status": "missing",
+        "plannedFiles": [
+          "frontend/tailwind.config.js",
+          "frontend/src/index.css",
+          "frontend/src/pages/HomePage.tsx",
+          "frontend/src/pages/CoursesPage.tsx",
+          "frontend/src/pages/BookConsultationPage.tsx",
+          "frontend/src/pages/WorkshopsPage.tsx",
+          "frontend/src/pages/BlogListingPage.tsx",
+          "frontend/src/pages/BlogDetailPage.tsx",
+          "frontend/src/pages/DashboardPage.tsx",
+          "frontend/src/pages/admin/AdminDashboardPage.tsx",
+          "frontend/src/pages/admin/AdminCoursesPage.tsx",
+          "frontend/src/pages/admin/AdminConsultationPage.tsx",
+          "frontend/src/pages/admin/AdminWorkshopsPage.tsx",
+          "frontend/src/pages/admin/AdminBlogPage.tsx",
+          "frontend/src/pages/admin/AdminStudentsPage.tsx",
+          "frontend/src/components/admin/AdminLayout.tsx",
+          "frontend/src/pages/CourseDetailPage.tsx",
+          "frontend/src/pages/LessonViewerPage.tsx",
+          "frontend/src/pages/BookingConfirmationPage.tsx"
+        ],
+        "matchedFiles": []
+      },
+      {
+        "id": "REQ-16",
+        "summary": "Update the Header component to match the reference design: logo on the left with site name in bold dark text, navigation links (Home, Consultations, Courses, Live Classes, Community) in dark charcoal with hover underline in gold, Login button as an outlined button, and a filled saffron 'Book Now' CTA button on the right. Remove any heavy background colors from the header; use a clean white sticky header with a subtle bottom border.",
+        "status": "missing",
+        "plannedFiles": [
+          "frontend/src/components/Header.tsx"
+        ],
+        "matchedFiles": []
+      },
+      {
+        "id": "REQ-17",
+        "summary": "Redesign the HomePage hero section to match the reference: light warm background, a small gold pill label above the headline (e.g. 'EXPERT VEDIC ASTROLOGY'), large two-line Poppins Bold headline ('Discover Your Cosmic Destiny with Vedic Astrology'), a short subheadline paragraph, a saffron 'Book Consultation' filled button and a ghost/outlined 'Explore Courses' button side by side, and a statistics row below showing Years Experience, Consultations count, and Courses count with large gold numbers and small labels.",
+        "status": "missing",
+        "plannedFiles": [
+          "frontend/src/pages/HomePage.tsx"
+        ],
+        "matchedFiles": []
+      },
+      {
+        "id": "REQ-18",
+        "summary": "Redesign the Consultation and Courses sections on the HomePage to use horizontal card layouts matching the reference: consultation service cards with a thin gold left border accent, course cards with a thumbnail image placeholder on the left, title, short description, MRP crossed out, discounted price in gold, and a saffron 'Book Now' / 'Enroll' button. Add small uppercase gold section-label tags ('OUR SERVICES', 'FEATURED COURSES') above each section heading.",
+        "status": "missing",
+        "plannedFiles": [
+          "frontend/src/pages/HomePage.tsx"
+        ],
+        "matchedFiles": []
+      },
+      {
+        "id": "REQ-19",
+        "summary": "Redesign the Live Classes / Workshops section on the HomePage to use a dark charcoal background band (the only dark section, used as a visual divider) with white text, a gold video/play icon, headline 'Join Live Classes', a short subheadline, a saffron CTA button, and a two-column grid of upcoming event cards below it with event title, date, and price in white/gold on dark.",
+        "status": "missing",
+        "plannedFiles": [
+          "frontend/src/pages/HomePage.tsx"
+        ],
+        "matchedFiles": []
+      },
+      {
+        "id": "REQ-20",
+        "summary": "Update the Footer to match the reference design: dark charcoal background (#1A1A1A), white logo and site name on the left with a short tagline, Quick Links column in the center, Contact Us column on the right with phone and email in white, social media icon row, and a bottom copyright bar. Footer layout should be a 3-column grid on desktop and stacked on mobile.",
+        "status": "missing",
+        "plannedFiles": [
+          "frontend/src/components/Footer.tsx"
+        ],
+        "matchedFiles": []
+      },
+      {
+        "id": "REQ-21",
+        "summary": "Generate a new hero background image for the site matching the reference aesthetic: a warm, softly lit photograph of two hands clasped together (representing trust/guidance) with a warm golden-amber light overlay, suitable as a right-side panel or full-bleed section background. Also generate a new site logo image: the text 'ShriMadhav Astrology' in a clean gold serif or semi-serif font on a transparent background. Use these generated images in the HomePage hero and Header respectively.",
+        "status": "missing",
+        "plannedFiles": [
+          "frontend/src/pages/HomePage.tsx",
+          "frontend/src/components/Header.tsx"
+        ],
+        "matchedFiles": []
+      }
+    ]
+  },
+  "changedFiles": [
+    "build-request.json",
+    "feature_evidence.json",
+    "frontend-implementation-plan.json",
+    "frontend/public/assets/generated/hero-hands-bg.dim_1400x800.png",
+    "frontend/public/assets/generated/logo-shrimadhav.dim_320x80.png",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

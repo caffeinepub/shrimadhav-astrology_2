@@ -1,0 +1,252 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 7,
+  "summary": "Premium astrology consultation and online course platform for SHRIMADHAV ASTROLOGY by Astrologer Nishant Madhav. Cosmic Light theme (white/ivory base, gold accents, saffron CTAs), Poppins + Open Sans fonts, mobile-first. Full-featured digital astrology academy with homepage, LMS, consultation booking, paid workshops, admin portal, Vimeo video hosting, Razorpay payments, and SEO optimization.",
+  "architectural_notes": [
+    "Razorpay as payment gateway for consultations, courses, and workshop registrations",
+    "Vimeo Pro/Business for private, domain-restricted video hosting with anti-piracy embedding",
+    "Role-based access control: admin, authenticated student (paid), authenticated student (unpaid), guest",
+    "Auto-generate Google Meet or Zoom link upon consultation booking confirmation",
+    "Cosmic Light theme: white/ivory base, gold accents, saffron CTA buttons; Poppins headings, Open Sans body",
+    "Consultation booking does not require user login; guests can book directly via calendar + slot selection"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Warm softly lit close-up photograph of two hands gently clasped together with a golden amber light wash and bokeh background, wide landscape format (hero-hands-bg.dim_1400x800.png)\n- Text logo reading 'ShriMadhav Astrology' in an elegant gold serif font on a transparent background (logo-shrimadhav.dim_320x80.png)",
+  "existing_features": [
+    {
+      "id": "feature-apply-the-cosmic-light-visual-theme-globally-ivory-white-fffdf7-background-gold-c9a84c-accents-saffron-ff6b00-call-to-action-buttons-poppins-semibold-bold-for-all-headings-open-sans-for-body-text-fully-responsive-mobile-first-layout-no-dark-backgrounds-anywhere-on-the-site",
+      "title": "Apply the Cosmic Light visual theme globally: ivory/white (#FFFDF7) background, gold (#C9A84C) accents, saffron (#FF6B00) call-to-action buttons, Poppins SemiBold/Bold for all headings, Open Sans for body text, fully responsive mobile-first layout. No dark backgrounds anywhere on the site.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-homepage-with-exactly-6-sections-in-order-1-hero-with-headline-navigate-your-destiny-with-the-stars-subheadline-referencing-astrologer-nishant-madhav-a-book-consultation-saffron-button-and-an-explore-courses-gold-outlined-button-2-about-astrologer-photo-placeholder-max-8-line-introduction-of-astrologer-nishant-madhav-3-consultation-overview-two-cards-for-1-hour-session-and-30-minute-session-each-with-a-book-now-cta-4-courses-overview-four-course-cards-with-mrp-crossed-out-and-discounted-price-shown-nakshatra-master-course-35-000-28-000-advanced-predictive-astrology-30-000-21-000-predictive-prashna-course-14-500-11-000-panchang-remedies-course-15-000-11-000-5-live-classes-paid-workshops-upcoming-events-list-with-a-countdown-timer-for-the-next-event-6-testimonials-contact-3-testimonial-cards-phone-8700810124-email-shrimadhavastrology-gmail-com-and-social-icon-links-keep-the-page-minimal-and-non-cluttered",
+      "title": "Build a homepage with exactly 6 sections in order: (1) Hero with headline 'Navigate Your Destiny with the Stars', subheadline referencing Astrologer Nishant Madhav, a 'Book Consultation' saffron button, and an 'Explore Courses' gold-outlined button. (2) About Astrologer: photo placeholder + max 8-line introduction of Astrologer Nishant Madhav. (3) Consultation Overview: two cards for 1-Hour Session and 30-Minute Session, each with a Book Now CTA. (4) Courses Overview: four course cards with MRP crossed out and discounted price shown — Nakshatra Master Course (₹35,000 → ₹28,000), Advanced Predictive Astrology (₹30,000 → ₹21,000), Predictive Prashna Course (₹14,500 → ₹11,000), Panchang & Remedies Course (₹15,000 → ₹11,000). (5) Live Classes & Paid Workshops: upcoming events list with a countdown timer for the next event. (6) Testimonials + Contact: 3 testimonial cards, phone (8700810124), email (shrimadhavastrology@gmail.com), and social icon links. Keep the page minimal and non-cluttered.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-user-authentication-system-using-internet-identity-users-can-sign-up-and-log-in-assign-roles-student-default-and-admin-store-user-profiles-in-the-backend-with-fields-principalid-name-email-role-enrolledcourses-array-of-courseids-createdat",
+      "title": "Implement a user authentication system using Internet Identity. Users can sign up and log in. Assign roles: 'student' (default) and 'admin'. Store user profiles in the backend with fields: principalId, name, email, role, enrolledCourses (array of courseIds), createdAt.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-student-dashboard-page-route-dashboard-show-my-courses-tab-listing-enrolled-courses-with-progress-bars-resume-lesson-button-that-navigates-to-the-last-incomplete-lesson-and-my-workshops-tab-listing-registered-workshops-with-replay-links-if-available-unenrolled-courses-show-a-locked-state-with-please-purchase-this-course-to-unlock-access-message",
+      "title": "Build the student dashboard page (route: /dashboard). Show: 'My Courses' tab listing enrolled courses with progress bars, 'Resume Lesson' button that navigates to the last incomplete lesson, and 'My Workshops' tab listing registered workshops with replay links if available. Unenrolled courses show a locked state with 'Please purchase this course to unlock access.' message.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-course-viewer-page-route-courses-courseid-lesson-lessonid-render-the-vimeo-embed-iframe-for-the-lesson-video-with-domain-restricted-embedding-attributes-no-download-controls-no-vimeo-logo-if-configurable-show-pdf-download-link-if-lesson-has-a-pdf-mark-lesson-complete-when-user-reaches-the-end-track-and-persist-lesson-progress-per-user-in-the-backend",
+      "title": "Build the course viewer page (route: /courses/:courseId/lesson/:lessonId). Render the Vimeo embed (iframe) for the lesson video with domain-restricted embedding attributes (no download controls, no Vimeo logo if configurable). Show PDF download link if lesson has a PDF. Mark lesson complete when user reaches the end. Track and persist lesson progress per user in the backend.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-consultation-booking-system-frontend-a-book-consultation-page-with-a-calendar-for-day-selection-available-time-slots-displayed-per-day-1-hour-and-30-minute-types-and-a-booking-form-name-email-phone-birth-details-backend-store-consultationslot-records-with-fields-id-date-time-duration-60-30-isblocked-bookedby-admin-can-create-slots-block-dates-and-cancel-reschedule-when-a-slot-is-booked-mark-it-isblocked-integrate-a-razorpay-payment-step-before-confirming-after-payment-success-mark-slot-as-booked-and-store-booking-record-with-a-placeholder-google-meet-link-field",
+      "title": "Build the consultation booking system. Frontend: a /book-consultation page with a calendar for day selection, available time slots displayed per day (1-Hour and 30-Minute types), and a booking form (name, email, phone, birth details). Backend: store ConsultationSlot records with fields: id, date, time, duration (60|30), isBlocked, bookedBy. Admin can create slots, block dates, and cancel/reschedule. When a slot is booked, mark it isBlocked. Integrate a Razorpay payment step before confirming. After payment success, mark slot as booked and store booking record with a placeholder Google Meet link field.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-workshops-live-classes-system-backend-store-workshop-records-with-fields-id-title-description-date-price-registeredusers-replayvimeourl-ispublished-frontend-workshops-page-listing-upcoming-workshops-with-countdown-timers-paid-registration-flow-using-razorpay-after-payment-add-user-to-registeredusers-replay-video-vimeo-embed-visible-only-to-registered-paid-users-in-their-dashboard",
+      "title": "Build the Workshops & Live Classes system. Backend: store Workshop records with fields: id, title, description, date, price, registeredUsers, replayVimeoUrl, isPublished. Frontend: /workshops page listing upcoming workshops with countdown timers. Paid registration flow using Razorpay. After payment, add user to registeredUsers. Replay video (Vimeo embed) visible only to registered paid users in their dashboard.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-admin-portal-route-admin-accessible-only-to-users-with-admin-role-sections-1-dashboard-total-revenue-student-count-upcoming-bookings-count-active-courses-count-2-consultation-management-list-of-slots-with-ability-to-create-slots-block-dates-cancel-reschedule-bookings-3-course-management-crud-for-courses-modules-lessons-vimeo-url-pdf-url-lock-unlock-and-manual-access-grants-4-student-management-table-of-all-users-showing-name-email-enrolled-courses-purchase-history-export-to-csv-5-workshop-management-create-edit-workshops-upload-replay-vimeo-url-view-registrations",
+      "title": "Build the Admin Portal (route: /admin, accessible only to users with 'admin' role). Sections: (1) Dashboard: total revenue, student count, upcoming bookings count, active courses count. (2) Consultation Management: list of slots with ability to create slots, block dates, cancel/reschedule bookings. (3) Course Management: CRUD for courses, modules, lessons (Vimeo URL, PDF URL, lock/unlock), and manual access grants. (4) Student Management: table of all users showing name, email, enrolled courses, purchase history; export to CSV. (5) Workshop Management: create/edit workshops, upload replay Vimeo URL, view registrations.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-blog-section-backend-store-blogpost-records-with-fields-id-title-slug-content-metatitle-metadescription-publishedat-ispublished-frontend-blog-listing-page-and-blog-slug-detail-page-admin-can-create-edit-and-publish-blog-posts-from-the-admin-portal-each-post-page-renders-metatitle-and-metadescription-in-the-document-head-for-seo",
+      "title": "Build a Blog section. Backend: store BlogPost records with fields: id, title, slug, content, metaTitle, metaDescription, publishedAt, isPublished. Frontend: /blog listing page and /blog/:slug detail page. Admin can create, edit, and publish blog posts from the admin portal. Each post page renders metaTitle and metaDescription in the document head for SEO.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-site-wide-navigation-header-showing-the-logo-shrimadhav-astrology-with-tagline-by-astrologer-nishant-madhav-nav-links-home-courses-consultations-workshops-blog-login-dashboard-button-and-a-saffron-book-now-cta-button-on-mobile-collapse-to-a-hamburger-menu-footer-should-include-contact-info-phone-8700810124-email-shrimadhavastrology-gmail-com-quick-links-and-social-icon-placeholders",
+      "title": "Implement a site-wide navigation header showing the logo 'SHRIMADHAV ASTROLOGY' with tagline 'By Astrologer Nishant Madhav', nav links (Home, Courses, Consultations, Workshops, Blog), Login/Dashboard button, and a saffron 'Book Now' CTA button. On mobile, collapse to a hamburger menu. Footer should include contact info (phone: 8700810124, email: shrimadhavastrology@gmail.com), quick links, and social icon placeholders.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-generate-and-use-a-hero-background-image-and-a-logo-image-for-the-site-render-the-generated-logo-in-the-header-and-the-hero-background-as-the-hero-section-s-full-width-background",
+      "title": "Generate and use a hero background image and a logo image for the site. Render the generated logo in the header and the hero background as the hero section's full-width background.",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-redesign-the-book-consultation-page-with-a-two-step-calendar-first-layout-step-1-shows-a-full-monthly-calendar-with-prev-next-month-navigation-today-highlighted-selected-date-highlighted-in-saffron-gold-once-the-user-clicks-a-date-step-2-renders-below-the-calendar-a-select-time-ist-section-showing-all-available-non-blocked-slots-for-that-date-as-a-responsive-grid-of-time-pill-buttons-e-g-10-00-10-30-11-00-matching-the-reference-image-layout-booked-blocked-slots-must-be-visually-greyed-out-and-non-clickable-selecting-a-time-pill-advances-to-the-booking-form-name-email-phone-birth-details-style-the-calendar-and-time-grid-using-the-cosmic-light-theme-ivory-background-gold-accents-saffron-for-the-selected-active-state-poppins-headings-open-sans-body-text-fully-mobile-responsive",
+      "title": "Redesign the /book-consultation page with a two-step calendar-first layout: Step 1 shows a full monthly calendar (with prev/next month navigation, today highlighted, selected date highlighted in saffron/gold). Once the user clicks a date, Step 2 renders below the calendar a 'Select Time (IST)' section showing all available (non-blocked) slots for that date as a responsive grid of time-pill buttons (e.g. 10:00, 10:30, 11:00 … matching the reference image layout). Booked/blocked slots must be visually greyed out and non-clickable. Selecting a time pill advances to the booking form (name, email, phone, birth details). Style the calendar and time grid using the Cosmic Light theme: ivory background, gold accents, saffron for the selected/active state, Poppins headings, Open Sans body text, fully mobile-responsive.",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-remove-the-authentication-login-requirement-from-the-consultation-booking-flow-anonymous-unauthenticated-users-must-be-able-to-fully-access-the-book-consultation-page-select-a-date-choose-a-slot-fill-in-the-booking-form-name-email-phone-birth-details-complete-razorpay-payment-and-receive-a-booking-confirmation-all-without-being-prompted-to-log-in-or-being-redirected-to-an-auth-screen-the-backend-booking-mutation-must-accept-guest-bookings-no-principalid-required-store-the-name-email-and-phone-provided-in-the-form-as-the-bookedby-identifier-instead",
+      "title": "Remove the authentication/login requirement from the consultation booking flow. Anonymous (unauthenticated) users must be able to fully access the /book-consultation page, select a date, choose a slot, fill in the booking form (name, email, phone, birth details), complete Razorpay payment, and receive a booking confirmation — all without being prompted to log in or being redirected to an auth screen. The backend booking mutation must accept guest bookings (no principalId required); store the name, email, and phone provided in the form as the bookedBy identifier instead.",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Homepage with 6 sections: Hero, About Astrologer, Consultation Overview, Courses Overview (4 courses with pricing), Live Classes/Workshops, Testimonials+Contact",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Consultation booking system: day-wise calendar, 1hr/30min slots, admin-controlled availability, auto slot blocking, Razorpay payment, confirmation email, auto Google Meet/Zoom link generation",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "LMS: user signup/login, student dashboard with My Courses, resume lesson, progress tracking, instant course unlock after payment, access control for paid-only content",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Vimeo video hosting integration: private videos, domain-restricted embedding, downloads disabled, no public Vimeo page, hide branding, embed in course lessons",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Live classes and paid workshops: paid registration, countdown timer, Zoom/Vimeo Live integration, replay for paid users stored in dashboard",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Admin portal: dashboard (revenue, students, bookings, courses), consultation management, course management, student management, workshop management",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "SEO optimization: editable meta titles/descriptions, blog section, schema markup, fast loading, mobile optimized, India GEO targeting, Google Analytics",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Security: SSL, secure payment encryption, role-based access control, anti-piracy video embedding",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-12",
+      "summary": "Build the backend data model and CRUD API for Courses. Each course has: id, title, description, mrpPrice, discountedPrice, modules (array of Module), isPublished. Each Module has: id, title, lessons (array of Lesson). Each Lesson has: id, title, vimeoEmbedUrl, pdfUrl, isFree. Provide query functions: getCourses(), getCourseById(id). Admin-only update functions: createCourse(), updateCourse(), deleteCourse(), addModule(), addLesson(), lockLesson(), unlockLesson(), grantAccess(userId, courseId).",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-13",
+      "summary": "Consultation booking: calendar UI to pick date, then display available slots for that date; no login required to book a consultation",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-14",
+      "summary": "Change the overall design and theme of the site (user requested a redesign/retheme without specific details)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-15",
+      "summary": "Replace the current Cosmic Light theme with a new warm astrology theme inspired by the uploaded reference image. Use a clean white/off-white base (#FFFFFF / #FFFDF7), warm amber/golden yellow accents (#F5A623 / #E8A020) for highlights and section labels, saffron-orange (#FF6B00) for primary CTA buttons, and deep charcoal (#1A1A1A) for body text. Section label tags (e.g. 'OUR SERVICES', 'FEATURED COURSES') should appear as small uppercase gold-colored text above section headings. Card backgrounds should be soft warm white with subtle gold borders or shadows. The hero section should use a light warm background (not dark) with large bold Poppins headings and a prominent CTA. Statistics row (Years Experience, Consultations, Courses) should display inline with gold numbers. Apply this theme consistently across all pages: HomePage, CoursesPage, BookConsultationPage, WorkshopsPage, BlogListingPage, BlogDetailPage, DashboardPage, and all admin pages.",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-16",
+      "summary": "Update the Header component to match the reference design: logo on the left with site name in bold dark text, navigation links (Home, Consultations, Courses, Live Classes, Community) in dark charcoal with hover underline in gold, Login button as an outlined button, and a filled saffron 'Book Now' CTA button on the right. Remove any heavy background colors from the header; use a clean white sticky header with a subtle bottom border.",
+      "reqIds": [
+        "REQ-16"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-17",
+      "summary": "Redesign the HomePage hero section to match the reference: light warm background, a small gold pill label above the headline (e.g. 'EXPERT VEDIC ASTROLOGY'), large two-line Poppins Bold headline ('Discover Your Cosmic Destiny with Vedic Astrology'), a short subheadline paragraph, a saffron 'Book Consultation' filled button and a ghost/outlined 'Explore Courses' button side by side, and a statistics row below showing Years Experience, Consultations count, and Courses count with large gold numbers and small labels.",
+      "reqIds": [
+        "REQ-17"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-18",
+      "summary": "Redesign the Consultation and Courses sections on the HomePage to use horizontal card layouts matching the reference: consultation service cards with a thin gold left border accent, course cards with a thumbnail image placeholder on the left, title, short description, MRP crossed out, discounted price in gold, and a saffron 'Book Now' / 'Enroll' button. Add small uppercase gold section-label tags ('OUR SERVICES', 'FEATURED COURSES') above each section heading.",
+      "reqIds": [
+        "REQ-18"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-19",
+      "summary": "Redesign the Live Classes / Workshops section on the HomePage to use a dark charcoal background band (the only dark section, used as a visual divider) with white text, a gold video/play icon, headline 'Join Live Classes', a short subheadline, a saffron CTA button, and a two-column grid of upcoming event cards below it with event title, date, and price in white/gold on dark.",
+      "reqIds": [
+        "REQ-19"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-20",
+      "summary": "Update the Footer to match the reference design: dark charcoal background (#1A1A1A), white logo and site name on the left with a short tagline, Quick Links column in the center, Contact Us column on the right with phone and email in white, social media icon row, and a bottom copyright bar. Footer layout should be a 3-column grid on desktop and stacked on mobile.",
+      "reqIds": [
+        "REQ-20"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-21",
+      "summary": "Generate a new hero background image for the site matching the reference aesthetic: a warm, softly lit photograph of two hands clasped together (representing trust/guidance) with a warm golden-amber light overlay, suitable as a right-side panel or full-bleed section background. Also generate a new site logo image: the text 'ShriMadhav Astrology' in a clean gold serif or semi-serif font on a transparent background. Use these generated images in the HomePage hero and Header respectively.",
+      "reqIds": [
+        "REQ-21"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "SHRIMADHAV ASTROLOGY",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

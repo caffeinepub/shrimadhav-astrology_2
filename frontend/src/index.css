@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.5rem;
+
+    /* Cosmic Light Theme */
+    --background: 0.985 0.008 85;
+    --foreground: 0.18 0.02 60;
+
+    --card: 0.995 0.004 85;
+    --card-foreground: 0.18 0.02 60;
+
+    --popover: 0.995 0.004 85;
+    --popover-foreground: 0.18 0.02 60;
+
+    /* Gold primary */
+    --primary: 0.68 0.12 75;
+    --primary-foreground: 0.995 0.004 85;
+
+    --secondary: 0.96 0.012 85;
+    --secondary-foreground: 0.18 0.02 60;
+
+    --muted: 0.94 0.01 85;
+    --muted-foreground: 0.52 0.02 60;
+
+    --accent: 0.94 0.015 75;
+    --accent-foreground: 0.18 0.02 60;
+
+    /* Saffron destructive-like for CTAs */
+    --destructive: 0.62 0.22 40;
+    --destructive-foreground: 0.995 0.004 85;
+
+    --border: 0.88 0.025 75;
+    --input: 0.88 0.025 75;
+    --ring: 0.68 0.12 75;
+
+    --chart-1: 0.68 0.12 75;
+    --chart-2: 0.62 0.22 40;
+    --chart-3: 0.55 0.15 200;
+    --chart-4: 0.72 0.18 120;
+    --chart-5: 0.65 0.2 300;
+
+    --sidebar: 0.99 0.006 85;
+    --sidebar-foreground: 0.18 0.02 60;
+    --sidebar-primary: 0.68 0.12 75;
+    --sidebar-primary-foreground: 0.995 0.004 85;
+    --sidebar-accent: 0.94 0.015 75;
+    --sidebar-accent-foreground: 0.18 0.02 60;
+    --sidebar-border: 0.88 0.025 75;
+    --sidebar-ring: 0.68 0.12 75;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-ivory text-charcoal font-body;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading;
+  }
+}
+
+@layer utilities {
+  .text-gold-gradient {
+    background: linear-gradient(135deg, oklch(0.72 0.14 75), oklch(0.58 0.1 65));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .bg-gold-gradient {
+    background: linear-gradient(135deg, oklch(0.72 0.14 75), oklch(0.62 0.1 65));
+  }
+
+  .section-padding {
+    @apply py-16 px-4 sm:px-6 lg:px-8;
+  }
+
+  .container-max {
+    @apply max-w-6xl mx-auto;
+  }
+}
